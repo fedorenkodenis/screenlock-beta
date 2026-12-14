@@ -5,6 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>ScreenLock Beta</title>
     <link>https://raw.githubusercontent.com/fedorenkodenis/screenlock-beta/main/appcast.xml</link>
     <item>
+      <title>ScreenLock 1.14.11</title>
+      <pubDate>Mon, 14 Dec 2026 14:24:20 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.14.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/fedorenkodenis/screenlock-beta/releases/download/v1.14.11/ScreenLock-1.14.11-33.zip" length="3024455" type="application/octet-stream" sparkle:edSignature="hFcKfq1z9ptxMkf2yHZ2Bq6fFr31Fn+TI7OmmQEqUimeKWcMSHvMm0DVmF6F9FbUyiTFYWyaTtVqW3YeLxETDA=="></enclosure>
+    </item>
+    <item>
       <title>ScreenLock 1.14.10</title>
       <pubDate>Sat, 12 Dec 2026 16:46:44 GMT</pubDate>
       <sparkle:version>32</sparkle:version>
@@ -118,6 +126,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VG/CXat3cyIcekD2hr34EKdUh2iQoZFWntOThWC4vXhM+nudWYHx1+6XCuqxU5WcILTFnQiKTNL9CONPREKCDA==
-length: 8948
+edSignature: nUNZbO3Yemd5pxA4enSHEW6FbH+l6ZjS8UcN8GWLuJ6YkmnoSwjQz8v65YjmGcrMRez32CJihdYxLXBk89MGAw==
+length: 9552
 -->
